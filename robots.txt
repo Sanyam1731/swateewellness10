@@ -1,0 +1,12 @@
+# Robots.txt for Swatee Wellness Centre
+# https://swateewellness.com
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://swateewellness.com/sitemap.xml
+
+# Disallow sensitive directories
+Disallow: /.git/
+Disallow: /.vscode/

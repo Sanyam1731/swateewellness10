@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="200" viewBox="0 0 500 200">
+  <!-- Blue circular arc -->
+  <path d="M120,100 A70,70 0 1,1 120,99.9" stroke="#0080A0" stroke-width="15" fill="none"/>
+  
+  <!-- Person figure -->
+  <circle cx="120" cy="70" r="15" fill="#0080A0"/>
+  <path d="M110,85 C110,110 130,110 130,85" stroke="#0080A0" stroke-width="15" fill="none"/>
+  
+  <!-- Green leaf elements -->
+  <path d="M90,120 C70,140 90,160 110,140" fill="#8AB833"/>
+  <path d="M130,140 C150,160 170,140 150,120" fill="#8AB833"/>
+  <path d="M120,130 L120,170" stroke="#8AB833" stroke-width="10" fill="none"/>
+  
+  <!-- Text elements -->
+  <text x="190" y="100" font-family="Arial" font-size="40" font-weight="bold" fill="#8AB833">Swatee Wellness</text>
+  <text x="190" y="140" font-family="Arial" font-size="24" font-weight="bold" fill="#0080A0">FAT TO FIT</text>
+  <line x1="190" y1="150" x2="450" y2="150" stroke="#CCCCCC" stroke-width="5"/>
+</svg>

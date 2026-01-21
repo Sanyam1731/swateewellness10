@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="90" fill="#f5f5f5"/>
+  <rect x="70" y="50" width="60" height="100" rx="10" ry="10" fill="#2E7D32"/>
+  <rect x="75" y="55" width="50" height="90" rx="8" ry="8" fill="#4CAF50"/>
+  <text x="100" y="100" font-family="Arial" font-size="16" text-anchor="middle" fill="#fff">PROTEIN</text>
+</svg>
